@@ -44,7 +44,7 @@ jobs:
           # cross-compile from the x86_64 Windows runner instead.
           - runs-on: windows-2022
             artifact: skia_windows_arm64
-            ext: dll
+            ext: lib
             install: ""
             target-arch: arm64
     steps:

@@ -197,9 +197,8 @@ Linux*)
 MINGW*)
 	OS_TYPE=windows
 	LIB_PREFIX=
-	LIB_EXT=.dll
+	LIB_EXT=.lib
 	PLATFORM_ARGS=" \
-      is_component_build=true \
       skia_enable_fontmgr_win=true \
       skia_use_fonthost_mac=false \
       skia_enable_fontmgr_fontconfig=false \

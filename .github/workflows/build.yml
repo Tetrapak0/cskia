@@ -38,7 +38,7 @@ jobs:
             install: brew install ninja python3
           - runs-on: windows-2022
             artifact: skia_windows_amd64
-            ext: dll
+            ext: lib
             install: ""
           # Native Windows arm64 runners can't build Skia because the build tools aren't available for arm64, so we
           # cross-compile from the x86_64 Windows runner instead.
